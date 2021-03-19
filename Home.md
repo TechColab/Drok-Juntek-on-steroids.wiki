@@ -22,3 +22,11 @@ would bring a much cleaner operation.
 We could get rid of the bias circuitry and all my workarounds in software and make it working OOB without calibration.
 What do you think about that?
 Regards
+
+2021-03-19@19:00    Phill
+You've lost me on the resistor(s) around J1-3. I've use my own numbering incase you didn't notice. Double-digits are where a sub-set of components is repeated for each channel (bias circuitry). KiCAD won't let you have multiple components with the same ID.  There's only one R2 in my schematic & PCB. Could you review & explain in more detail?
+
+Only 60V?  My BST900W (same controller board as B3603) goes up to 120V!  
+Swapping I2C pins is no problem.  I love I2C - so many cheap modules!  But modules are not as neat as onboard circuitry.
+
+Do you have a preference between THT (through hole) & SMT (surface mount)?  Were you thinking of this as a solder-at-home kit or fully populated board ready for the user to plug in their ESP32?
