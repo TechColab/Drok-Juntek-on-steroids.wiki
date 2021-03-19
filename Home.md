@@ -68,3 +68,12 @@ They are more likely to have the old style TTH components at hand.
 
 I still think that an option to solder on a protoboard is a plus: many people have them in a drawer and can immediately start soldering.
 
+P.S. I had a closer look at your JPG.
+I did not notice the "1" from R 21, my mistake.
+
+So my corrected sentence is now:
+Could you possibly provide a solder bridge to connect R31 either to pin3 or to the resistor R2? (which could have been renamed R34 to keep consistent with your numbering scheme).
+
+I remains that Pin3 of J1 is only 100% free on a Juntek, so an option to get the input voltage feed-back elsewhere  with no connection to Pin3 of J1 must be given.
+
+
