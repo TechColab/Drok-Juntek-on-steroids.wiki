@@ -31,3 +31,5 @@ Only 60V?  My BST900W (same controller board as B3603) goes up to 120V!
 Swapping I2C pins is no problem.  I love I2C - so many cheap modules!  But modules are not as neat as onboard circuitry.
 
 Do you have a preference between THT (through hole) & SMT (surface mount)?  Were you thinking of this as a solder-at-home kit or fully populated board ready for the user to plug in their ESP32?
+
+Also, check out the J1-3 on the bottom board at https://github.com/baruch/b3603
