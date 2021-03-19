@@ -33,3 +33,38 @@ Swapping I2C pins is no problem.  I love I2C - so many cheap modules!  But modul
 Do you have a preference between THT (through hole) & SMT (surface mount)?  Were you thinking of this as a solder-at-home kit or fully populated board ready for the user to plug in their ESP32?
 
 Also, check out the J1-3 on the bottom board at https://github.com/baruch/b3603
+
+
+Finally i would like to switch to V2.0 using an additional I2C 16bit, 4 channel ADC  ADS1115.  
+With this module, conveniently placed under the TTGO, everything becomes MUCH easier.
+
+This new solution uses less components, is easier to solder on a prototype, will be much more precise, factory calibrated and the measuring ranges can be determined/changed by software.
+
+ ## Bill of materials
+
+- Juntek DSP 3606 / Drok 
+- TTGO ESP32 TFT board
+- ADS1115 external ADC board
+- 4 x 6 cm prototyping board
+- pin male / female pin headers
+- 1 x 100 k resistor
+- 1 x 5,6M resistor to measure up to 58V Vin
+- 2 x 68 k resistors
+- 1 x 470uF 16V chem capacitor **
+
+![image](https://user-images.githubusercontent.com/14197155/111845232-bbe2a780-8904-11eb-99dd-2d354bb2c001.png)  
+
+With this solution almost all the upper GPIO pins remain free and one could use them to provide a local control interface.  
+
+I made previously some experiments (and have code to recycle with touch pads and also control over an IR remote.  
+
+I will now edit the new schematic, wire the new prototype and adjust + test the software.   
+Please stand by for a couple of days until I have tested the new design.  
+
+V1 with the internal bad ADCs remains an option, but will be soon deprecated.  
+
+Regarding PCB choices, old style TTH is more accessible for many people, scared by SMD soldering.   
+They are more likely to have the old style TTH components at hand.  
+
+I still think that an option to solder on a protoboard is a plus: many people have them in a drawer and can immediately start soldering.
+
