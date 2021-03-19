@@ -76,4 +76,17 @@ Could you possibly provide a solder bridge to connect R31 either to pin3 or to t
 
 I remains that Pin3 of J1 is only 100% free on a Juntek, so an option to get the input voltage feed-back elsewhere  with no connection to Pin3 of J1 must be given.
 
+P.P.S. 
+"Only 60V? My BST900W (same controller board as B3603) goes up to 120V!"
+
+Here it's you who made the mistake: i was speaking of the INPUT voltage measured.
+The BST900W is a boost converter with 60V input max and it can boost up to 120V output.
+
+The output voltage  divider to measure is already done by the motherboard, which delivers a reduced (normalized) feed-back voltage 0..2,5V on pin 2 of J1.
+
+By the way: 120V DC is a murdering voltage! it can maintain sparks up to 30cm and kills you much radically than 110V/240V AC.
+But I suppose you know...
+
+
+
 
