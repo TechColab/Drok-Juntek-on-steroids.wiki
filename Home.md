@@ -34,6 +34,7 @@ Do you have a preference between THT (through hole) & SMT (surface mount)?  Were
 
 Also, check out the J1-3 on the bottom board at https://github.com/baruch/b3603
 
+### **2021-03-19    rin67630**
 
 Finally i would like to switch to V2.0 using an additional I2C 16bit, 4 channel ADC  ADS1115.  
 With this module, conveniently placed under the TTGO, everything becomes MUCH easier.
@@ -87,6 +88,9 @@ The output voltage  divider to measure is already done by the motherboard, which
 By the way: 120V DC is a murdering voltage! it can maintain sparks up to 30cm and kills you much radically than 110V/240V AC.
 But I suppose you know...
 
-
+### 2021-03-20 techcolab
+Doh! You're right about the input vs output voltage.  Shame they don't put the Vin_sense through a voltage divider on the main board.
+New "TestPoint" hole for flying-wire to Vin_sense.  I'll hold off doing any more until you've completed testing on the final version.
+Regards.
 
 
