@@ -108,3 +108,5 @@ Regards.
 P.S. I have studied a couple of forks from the first project from Baruch. This one is for a BST900 booster.
 [BST900 fork from Baruch.](https://github.com/andredemari/BST900)
 That gave me some additional information about the pins of the control connector.
+
+Anyhow the approach to replace the ST controller by an ESP32 seems preferable. You always can revert to the original.
