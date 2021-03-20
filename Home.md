@@ -104,3 +104,7 @@ You are pretty constrained on every edge excepted the lower edge.
 ![image](https://user-images.githubusercontent.com/14197155/111861373-0b999100-894e-11eb-9e43-16fa2c38d2ef.png)  
 Well, one could use a smaller flat cap, but they are not common.
 Regards.
+
+P.S. I have studied a couple of forks from the first project from Baruch. This one is for a BST900 booster.
+[BST900 fork from Baruch.](https://github.com/andredemari/BST900)
+That gave me some additional information about the pins of the control connector.
