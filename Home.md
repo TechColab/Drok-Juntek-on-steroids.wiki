@@ -93,13 +93,14 @@ Doh! You're right about the input vs output voltage.  Shame they don't put the V
 New "TestPoint" hole for flying-wire to Vin_sense.  I'll hold off doing any more until you've completed testing on the final version.
 Regards.
 
-
+### **2021-03-20    rin67630**
 Just a few remarks regarding your KiCad files.
 The brand of the motherboard is Juntek and not "Junket". Albeit the project is a funny trip... :-) 
 But more important: 
 1) on my Drok, your J2 header will horizontally be conflicting with the big capacitor of some Drok motherboards. Vertically it will conflict with the TTGO. I had to cut-off the upper right corner of my prototype.  
 ![image](https://user-images.githubusercontent.com/14197155/111861640-3e448900-8950-11eb-919c-7a8beb4234f4.png)  
-You are pretty constrained on every edge excepted the lower edge.
-2) I suppose that KiCad will not let you plan horizontal capacitors: the 470uF cap just fits horizontally behind the TTGO as i have placed it on the proto.
-![image](https://user-images.githubusercontent.com/14197155/111861373-0b999100-894e-11eb-9e43-16fa2c38d2ef.png)
+You are pretty constrained on every edge excepted the lower edge.  
+2) I suppose that KiCad will not let you plan horizontal capacitors: the 470uF cap just fits horizontally behind the TTGO as i have placed it on the proto.  
+![image](https://user-images.githubusercontent.com/14197155/111861373-0b999100-894e-11eb-9e43-16fa2c38d2ef.png)  
 Well, one could use a smaller flat cap, but they are not common.
+Regards.
