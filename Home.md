@@ -110,3 +110,8 @@ P.S. I have studied a couple of forks from the first project from Baruch. This o
 That gave me some additional information about the pins of the control connector.
 
 Anyhow the approach to replace the ST controller by an ESP32 seems preferable. You always can revert to the original.
+
+### 2021-03-21 techcolab
+The PCB physical outline is in yellow with rounded corners.  The white outline show the size of my PSU's daughter board. 
+Could you tell me the dimensions of the original daughter board from your PSU, including the distance from the right connector to the edge?
+I oriented the legs & kept space to the side of the big cap to allow it to lie down (to its left). I'm sure there may be some KiCAD libraries to display a cap like this, or one could be created. If someone else can do that then great.
