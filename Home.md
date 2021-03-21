@@ -116,3 +116,4 @@ The PCB physical outline is in yellow with rounded corners.  The white outline s
 I will try to add an appropriate corner cut-out.  A pic of the proto board in. situ, taken form directly above may help. 
 Also a pic &/ dimensions of your PSU's original daughter board, in situ from directly above.  Ta.
 I oriented the legs & kept space to the side of the big cap to allow it to lie down (to its left so it doesn't stick out to the North). I'm sure there may be some KiCAD libraries to display a cap like this, or one could be created. If someone else can do that then great.
+I also don't know how to get KiCAD to just show an unpopulated connector so take the 2 4-pin headers as just a suggestion.
